@@ -1,0 +1,14 @@
+﻿# dependencies
+node_modules/
+# build outputs
+dist/
+frontend/dist/
+# local env files
+.env
+# IDE
+.vscode/
+.DS_Store
+# logs
+npm-debug.log
+yarn-error.log
+package-lock.json
